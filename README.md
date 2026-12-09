@@ -10,3 +10,6 @@ docker pull ghcr.io/painless-software/debian-build-django:trixie
 
 The `bookworm` and `trixie` tags track the latest builds for Debian 12 and
 Debian 13, respectively.
+
+After the first publication, set the package visibility to public in GitHub
+Packages settings to allow anonymous pulls.
