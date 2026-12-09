@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        release: [bookworm, trixie]
+        tag: [bookworm, bookworm-slim, trixie, trixie-slim]
     steps:
       - uses: actions/checkout@v7.0.1
       - name: Log in to GitHub Container Registry
@@ -38,5 +38,5 @@ jobs:
         with:
           context: .
           push: ${{ github.ref == 'refs/heads/main' }}
-          build-args: DEBIAN_RELEASE=${{ matrix.release }}
-          tags: ${{ steps.image.outputs.name }}:${{ matrix.release }}
+          build-args: DEBIAN_TAG=${{ matrix.tag }}
+          tags: ${{ steps.image.outputs.name }}:${{ matrix.tag }}

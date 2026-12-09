@@ -1,5 +1,5 @@
-ARG DEBIAN_RELEASE=bookworm
-FROM debian:${DEBIAN_RELEASE}
+ARG DEBIAN_TAG=bookworm
+FROM debian:${DEBIAN_TAG}
 
 RUN apt-get update -qq \
  && apt-get install -y -qq --no-install-recommends \
