@@ -6,8 +6,8 @@ They are published to GitHub Container Registry:
 
 ```sh
 docker pull ghcr.io/painless-software/debian-build-django:bookworm
-docker pull ghcr.io/painless-software/debian-build-django:trixie
 docker pull ghcr.io/painless-software/debian-build-django:bookworm-slim
+docker pull ghcr.io/painless-software/debian-build-django:trixie
 docker pull ghcr.io/painless-software/debian-build-django:trixie-slim
 ```
 
